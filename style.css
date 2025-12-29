@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar com as cores da marca */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #001f3f; /* Azul Escuro */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffd700; /* Dourado */
+  border-radius: 5px;
+  border: 2px solid #001f3f; /* Borda para separar do track */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e6c200; /* Dourado um pouco mais escuro no hover */
+}
+
+/* Animações de Scroll Reveal */
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-up {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+  visibility: hidden;
+}
+
+.reveal {
+  transform: translateY(30px);
+}
+.reveal-left {
+  transform: translateX(-50px);
+}
+.reveal-right {
+  transform: translateX(50px);
+}
+.reveal-up {
+  transform: translateY(40px);
+}
+
+.active-reveal {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, 0);
+}
+
+.delay-100 {
+  transition-delay: 100ms;
+}
+.delay-200 {
+  transition-delay: 200ms;
+}
+.delay-300 {
+  transition-delay: 300ms;
+}

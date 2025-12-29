@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LKRun Assessoria Esportiva - Especializada em Corrida de Rua."
+    />
+    <title>LKRun Assessoria Esportiva</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: "#001F3F", // Azul Escuro Profundo da imagem
+                accent: "#FFD700", // Amarelo/Dourado Vibrante da imagem
+                light: "#F4F4F9", // Cor de fundo clara
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-brand-light text-brand-dark font-sans antialiased">
+    <header
+      id="header"
+      class="fixed w-full z-50 transition-all duration-300 bg-brand-dark/95 backdrop-blur-sm text-white py-4 shadow-lg border-b border-brand-accent/20"
+    >
+      <div class="container mx-auto px-6 flex justify-between items-center">
+        <a href="#" class="flex items-center gap-2 group">
+          <div
+            class="relative w-10 h-10 bg-brand-dark rounded-full border-2 border-brand-accent flex items-center justify-center overflow-hidden"
+          >
+            <i
+              data-lucide="person-running"
+              class="text-white w-6 h-6 absolute -left-1"
+            ></i>
+          </div>
+          <div class="text-2xl font-bold tracking-tighter leading-none">
+            <span class="text-brand-accent">LK</span
+            ><span class="text-white">RUN</span>
+            <span
+              class="block text-[0.6rem] font-light tracking-widest text-brand-accent/80 uppercase -mt-1"
+              >Assessoria Esportiva</span
+            >
+          </div>
+        </a>
+
+        <nav class="hidden md:flex space-x-8 font-medium items-center">
+          <a href="#home" class="hover:text-brand-accent transition-colors"
+            >Início</a
+          >
+          <a href="#sobre" class="hover:text-brand-accent transition-colors"
+            >Sobre</a
+          >
+          <a href="#treinos" class="hover:text-brand-accent transition-colors"
+            >Planos</a
+          >
+          <a
+            href="#contato"
+            class="bg-brand-accent text-brand-dark px-6 py-2 rounded-full font-bold hover:bg-white hover:text-brand-dark transition-all hover:scale-105 shadow-[0_0_15px_rgba(255,215,0,0.3)]"
+            >Fale Conosco</a
+          >
+        </nav>
+
+        <button
+          id="menu-btn"
+          class="md:hidden text-brand-accent focus:outline-none"
+        >
+          <i data-lucide="menu" class="w-8 h-8"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-brand-dark border-t border-brand-accent/30 absolute w-full"
+      >
+        <nav class="flex flex-col p-6 space-y-4 text-center font-medium">
+          <a href="#home" class="mobile-link hover:text-brand-accent">Início</a>
+          <a href="#sobre" class="mobile-link hover:text-brand-accent">Sobre</a>
+          <a href="#treinos" class="mobile-link hover:text-brand-accent"
+            >Planos</a
+          >
+          <a href="#contato" class="mobile-link text-brand-accent font-bold"
+            >Contato</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <section
+      id="home"
+      class="relative h-screen flex items-center justify-center overflow-hidden bg-brand-dark"
+    >
+      <div class="absolute inset-0 z-0 opacity-40">
+        <img
+          src="Finalizando mais um ano com a Volta Internacional da Pampulha, pela segunda vez. 🏃_♂️Obrigado D.jpg"
+          alt="Corredor de rua"
+          class="w-full h-full object-contain grayscale"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/80 to-transparent"
+        ></div>
+      </div>
+
+      <div
+        class="container mx-auto px-6 relative z-10 text-white mt-16 text-center md:text-left reveal"
+      >
+        <span
+          class="inline-block py-1 px-3 rounded-full bg-brand-accent/20 text-brand-accent font-bold text-sm mb-4 border border-brand-accent/50 uppercase tracking-wider"
+          >Especialista em Corrida de Rua</span
+        >
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+          Sua melhor versão <br />
+          <span class="text-brand-accent">nas ruas.</span>
+        </h1>
+        <p
+          class="text-lg md:text-xl text-slate-300 mb-8 max-w-lg md:mx-0 mx-auto"
+        >
+          Planilhas de corrida estruturadas para você evoluir com segurança, do
+          5km à Maratona. Corra com propósito.
+        </p>
+        <div
+          class="flex flex-col md:flex-row gap-4 justify-center md:justify-start"
+        >
+          <a
+            href="#treinos"
+            class="inline-flex items-center justify-center gap-2 bg-brand-accent text-brand-dark font-bold py-4 px-8 rounded-full hover:bg-white transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(255,215,0,0.4)]"
+          >
+            Ver Planos <i data-lucide="arrow-right"></i>
+          </a>
+          <a
+            href="#sobre"
+            class="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold py-4 px-8 rounded-full hover:bg-white/10 transition-all"
+          >
+            Saiba Mais
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="py-24 bg-white relative overflow-hidden">
+      <div
+        class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="reveal-left order-2 md:order-1">
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-6">
+            Por que escolher a <span class="text-brand-accent">LK RUN?</span>
+          </h2>
+          <p class="text-slate-600 mb-6 leading-relaxed">
+            Sair para correr sem planejamento pode te levar a lesões e
+            estagnação. Na LK RUN, acreditamos que uma planilha bem estruturada
+            é o mapa para sua evolução segura e consistente.
+          </p>
+
+          <div class="grid grid-cols-3 gap-4 text-center mt-10">
+            <div
+              class="flex flex-col items-center p-4 rounded-2xl bg-brand-light border border-brand-dark/10 hover:border-brand-accent transition-colors"
+            >
+              <div
+                class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center mb-3 border-2 border-brand-accent text-brand-accent"
+              >
+                <i data-lucide="users" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-bold text-brand-dark">Atletas</h3>
+              <p class="text-xs text-slate-500">Comunidade</p>
+            </div>
+            <div
+              class="flex flex-col items-center p-4 rounded-2xl bg-brand-light border border-brand-dark/10 hover:border-brand-accent transition-colors"
+            >
+              <div
+                class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center mb-3 border-2 border-brand-accent text-brand-accent"
+              >
+                <i data-lucide="clipboard-list" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-bold text-brand-dark">Planilhas</h3>
+              <p class="text-xs text-slate-500">Personalizadas</p>
+            </div>
+            <div
+              class="flex flex-col items-center p-4 rounded-2xl bg-brand-light border border-brand-dark/10 hover:border-brand-accent transition-colors"
+            >
+              <div
+                class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center mb-3 border-2 border-brand-accent text-brand-accent"
+              >
+                <i data-lucide="timer" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-bold text-brand-dark">Treinos</h3>
+              <p class="text-xs text-slate-500">Com Propósito</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative reveal-right order-1 md:order-2">
+          <div
+            class="absolute -top-4 -right-4 w-32 h-32 bg-brand-accent/20 rounded-full z-0 blur-2xl"
+          ></div>
+          <div
+            class="absolute -bottom-4 -left-4 w-32 h-32 bg-brand-dark/20 rounded-full z-0 blur-2xl"
+          ></div>
+          <img
+            src="Finalizando mais um ano com a Volta Internacional da Pampulha, pela segunda vez. 🏃_♂️Obrigado D.jpg"
+            alt="Treino de corrida"
+            class="relative z-10 rounded-2xl shadow-2xl object-cover h-[500px] w-full border-4 border-white"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="treinos" class="py-24 bg-brand-light">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">
+            Nossos Planos de Corrida
+          </h2>
+          <p class="text-slate-600 max-w-xl mx-auto">
+            Do iniciante ao avançado, temos a estratégia certa para o seu
+            objetivo nas ruas.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition-all hover:-translate-y-2 border-t-4 border-brand-dark reveal-up delay-100 group"
+          >
+            <div
+              class="bg-brand-dark w-16 h-16 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-brand-accent group-hover:text-brand-dark transition-colors"
+            >
+              <i data-lucide="footprints" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-brand-dark">
+              Iniciante (Caminhada/Trote)
+            </h3>
+            <p class="text-slate-600 mb-6 text-sm">
+              O mapa para iniciar sua jornada com segurança. Progressão
+              controlada para criar base e evitar lesões.
+            </p>
+            <ul class="text-sm text-slate-500 space-y-2 mb-6">
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Adaptação muscular
+              </li>
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Melhora cardiorrespiratória
+              </li>
+            </ul>
+            <a
+              href="#contato"
+              class="text-brand-dark font-bold hover:text-brand-accent transition-colors flex items-center gap-1"
+              >Eu quero <i data-lucide="chevron-right" class="w-4 h-4"></i
+            ></a>
+          </div>
+
+          <div
+            class="bg-brand-dark p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all hover:-translate-y-2 border-t-4 border-brand-accent text-white reveal-up delay-200 transform scale-105 md:scale-110 z-10 relative"
+          >
+            <div
+              class="absolute top-0 right-0 bg-brand-accent text-brand-dark text-xs font-bold px-4 py-1 rounded-bl-lg rounded-tr-lg uppercase"
+            >
+              Mais Popular
+            </div>
+            <div
+              class="bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 text-brand-accent border-2 border-brand-accent"
+            >
+              <i data-lucide="trending-up" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-brand-accent">
+              Intermediário (5km a 15km)
+            </h3>
+            <p class="text-slate-300 mb-6 text-sm">
+              Para quem já corre e quer evoluir pace e distância. Treinos com
+              propósito: tiros, ritmo e rodagens.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 mb-6">
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Melhora de Pace
+              </li>
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Preparação para provas
+              </li>
+            </ul>
+            <a
+              href="#contato"
+              class="text-brand-accent font-bold hover:text-white transition-colors flex items-center gap-1"
+              >Eu quero <i data-lucide="chevron-right" class="w-4 h-4"></i
+            ></a>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition-all hover:-translate-y-2 border-t-4 border-brand-dark reveal-up delay-300 group"
+          >
+            <div
+              class="bg-brand-dark w-16 h-16 rounded-full flex items-center justify-center mb-6 text-white group-hover:bg-brand-accent group-hover:text-brand-dark transition-colors"
+            >
+              <i data-lucide="medal" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-brand-dark">
+              Avançado (Meia e Maratona)
+            </h3>
+            <p class="text-slate-600 mb-6 text-sm">
+              Ciclos específicos para longas distâncias. Controle de variáveis
+              para transformar esforço em performance.
+            </p>
+            <ul class="text-sm text-slate-500 space-y-2 mb-6">
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Volume com estratégia
+              </li>
+              <li>
+                <i
+                  data-lucide="check"
+                  class="inline w-4 h-4 text-brand-accent mr-1"
+                ></i>
+                Fortalecimento específico
+              </li>
+            </ul>
+            <a
+              href="#contato"
+              class="text-brand-dark font-bold hover:text-brand-accent transition-colors flex items-center gap-1"
+              >Eu quero <i data-lucide="chevron-right" class="w-4 h-4"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contato"
+      class="py-24 bg-brand-dark text-white relative overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 opacity-10 pointer-events-none"
+        style="
+          background-image: repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 49px,
+            #ffd700 49px,
+            #ffd700 51px
+          );
+          transform: skewX(-20deg);
+        "
+      ></div>
+
+      <div class="container mx-auto px-6 text-center relative z-10 reveal">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Bora pra pista?</h2>
+        <p class="text-slate-300 mb-10 max-w-2xl mx-auto text-lg">
+          Agende sua avaliação inicial e comece a treinar com uma planilha feita
+          exclusivamente para você.
+        </p>
+
+        <div
+          class="flex flex-col md:flex-row justify-center items-center gap-6"
+        >
+          <a
+            href="https://wa.me/5535998789102"
+            target="_blank"
+            class="w-full md:w-auto flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-4 px-8 rounded-full transition-all hover:scale-105 shadow-lg"
+          >
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+            Chamar no WhatsApp
+          </a>
+
+          <a
+            href="https://www.instagram.com/lkrun.assessoria/?hl=pt-br"
+            target="_blank"
+            class="w-full md:w-auto flex items-center justify-center gap-3 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-bold py-4 px-8 rounded-full transition-all hover:scale-105 shadow-lg"
+          >
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+            Siga no Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-[#00152b] text-slate-400 py-8 text-sm border-t border-brand-dark/50"
+    >
+      <div
+        class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <div class="flex items-center gap-2">
+          <i data-lucide="person-running" class="text-brand-accent w-5 h-5"></i>
+          <p class="font-bold text-white">
+            LK<span class="text-brand-accent">RUN</span>
+          </p>
+        </div>
+        <p>&copy; 2025 Todos os direitos reservados.</p>
+        <p>
+          Desenvolvido por
+          <a
+            href="https://portifolioeverton.vercel.app/"
+            class="text-brand-accent hover:underline font-bold transition-colors"
+            >ECI Tecnologia</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Inicializa os ícones do Lucide
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
